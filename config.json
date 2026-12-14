@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "dbt-labs/dbt-release",
+    "synced_tag": null,
+    "synced_commit": "039bd7b84d3a6ef12581ff2c9be4010f51eeb3e6",
+    "archived": false
+  }
+}
