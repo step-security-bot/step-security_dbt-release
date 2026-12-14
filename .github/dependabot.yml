@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /latest-wrangler
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /latest-wrangler
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /next-cloud-release-version
+    schedule:
+      interval: daily
+
+  - package-ecosystem: pip
+    directory: /next-cloud-release-version
+    schedule:
+      interval: daily
